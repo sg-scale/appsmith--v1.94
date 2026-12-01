@@ -13814,7 +13814,7 @@ __metadata:
     fast-sort: ^3.4.0
     fastdom: ^1.0.11
     file-loader: ^6.2.0
-    focus-trap-react: ^8.9.2
+    focus-trap-react: ^12.0.4
     fs-extra: ^10.0.0
     fuse.js: ^3.4.5
     fusioncharts: ^3.18.0
@@ -20069,25 +20069,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"focus-trap-react@npm:^8.9.2":
-  version: 8.11.0
-  resolution: "focus-trap-react@npm:8.11.0"
+"focus-trap-react@npm:^12.0.4":
+  version: 12.0.4
+  resolution: "focus-trap-react@npm:12.0.4"
   dependencies:
-    focus-trap: ^6.9.0
+    focus-trap: ^8.2.5
+    tabbable: ^6.5.2
   peerDependencies:
-    prop-types: ^15.8.1
-    react: ">=16.0.0"
-    react-dom: ">=16.0.0"
-  checksum: 5d5d283664bb0e42b5cd9de0836991edc2f4bb93be263e46c45fe5c64e20b221e424c5a837b4ee2fcbf7e73cc49636c8dc0f56cfb98a49f42ffbda5ec8b148bb
+    "@types/react": ^18.0.0 || ^19.0.0
+    "@types/react-dom": ^18.0.0 || ^19.0.0
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+  checksum: 2bd1d3f40e3f63d128524023287821be0e86a551d8bfa6f50e6de6d0290536caabcf0703d24aed0399fa19dbafdcfd101b1825c016c4b16b5e78e70cd36997fa
   languageName: node
   linkType: hard
 
-"focus-trap@npm:^6.9.0":
-  version: 6.9.0
-  resolution: "focus-trap@npm:6.9.0"
+"focus-trap@npm:^8.2.5":
+  version: 8.2.6
+  resolution: "focus-trap@npm:8.2.6"
   dependencies:
-    tabbable: ^5.3.1
-  checksum: 5ae849bbde67bb2bee175be17bb8a8d50db8ca8d9b3b0cf09f36ce2f9dff042f037f4d161acf6fe22eb952ae758559ec0018a565f44134a49959e49ea135dc2c
+    tabbable: ^6.5.2
+  checksum: bc8b486782ee84ea854a4b293e04d6df35234e5929b70726204286b63b0151930fca21433609b9a0175124bf1ed54d62d2bc03e9153f9ad143ec5a1c684b38d8
   languageName: node
   linkType: hard
 
